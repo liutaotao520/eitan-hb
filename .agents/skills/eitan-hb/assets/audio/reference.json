@@ -1,0 +1,20 @@
+{
+  "name": "music-uke-only",
+  "role": "user-approved clean background reference and default asset",
+  "approved_on": "2026-11-17",
+  "source": "D:\\Programs\\WorkBuddy-Data\\workspace\\2026-11-17-10-07-23\\hearth-paw-site\\showcase-assets\\music-uke-only.m4a",
+  "asset": "music-uke-only.m4a",
+  "sha256": "5bd137366c60bb1b5237c971e95bb4d98db0031d8165605644b3c073554ca4e8",
+  "bytes": 915092,
+  "duration_seconds": 54,
+  "sample_rate": 48000,
+  "channels": 2,
+  "preference": {
+    "clean_and_sparse": true,
+    "no_dingdong_or_notification_tones": true,
+    "no_page_or_transition_sfx": true,
+    "continuous_across_scenes": true
+  },
+  "rights_note": "User-supplied reference for this skill; no independent license determination.",
+  "recorded_at": "2026-11-17T03:14:34.315203+00:00"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "eitan-hb"
+  short_description: "使用一张或多张参考图制作设计汇报，并导出网页、视频、可编辑PPTX和PDF"
+  default_prompt: "使用 $eitan-hb 读取我提供的一张或多张参考图与项目资料，制作统一风格的设计汇报，并保存可编辑项目。"
+policy:
+  allow_implicit_invocation: true

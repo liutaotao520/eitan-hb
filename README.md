@@ -2,7 +2,11 @@
 
 把一组空间照片、效果图和设计说明，做成客户可以直接打开的动态网页。现场讲方案可以用可编辑的 PowerPoint，会后可以发 PDF，也可以把同一组镜头导出为带配乐的 MP4。WorkBuddy 和 Codex 共用同一个本地引擎。
 
-**[下载 Windows x64 完整安装包](https://github.com/liutaotao520/eitan-hb/releases/download/v2026.11.27/eitan-hb-setup-windows-x64-20261127.zip)** · [查看所有版本](https://github.com/liutaotao520/eitan-hb/releases)
+**新电脑首次安装**需要 Windows x64 离线整合包 `eitan-hb-setup-windows-x64-20261127.zip`（435 MB）。GitHub 发行页目前还没有这个附件。手头已有整合包的用户可按下方步骤安装。[查看发行页](https://github.com/liutaotao520/eitan-hb/releases)
+
+**已经装好 eitan-hb 引擎**的电脑可以直接下载对应的技能包：[WorkBuddy 技能 ZIP](https://raw.githubusercontent.com/liutaotao520/eitan-hb/main/skills/eitan-hb-skill-workbuddy.zip) · [Codex 技能 ZIP](https://raw.githubusercontent.com/liutaotao520/eitan-hb/main/skills/eitan-hb-skill-codex.zip)。两个小包各约 0.95 MB，均需配合本机引擎使用。
+
+如果下载的是 `eitan-hb-main.zip`，先解压。`skills` 文件夹里有这两个可导入的 ZIP，`.agents/skills/eitan-hb` 里有 `SKILL.md` 和调用引擎的 Python 脚本。完整离线运行环境随上面的 435 MB 整合包提供。
 
 ![《木影炉光》的网页开场，餐厅照片铺满屏幕，项目标题位于左下角，右上角是汇报菜单](screenshots/oak-ember-showcase.jpg)
 
@@ -22,7 +26,7 @@
 
 ## 在新电脑上安装
 
-1. 准备好 WorkBuddy 或 Codex。下载上方的完整 ZIP（约 435 MB），整包解压到 Windows x64 电脑的 D 盘，例如 `D:\Installers`。
+1. 准备好 WorkBuddy 或 Codex。将完整安装包 `eitan-hb-setup-windows-x64-20261127.zip` 整包解压到 Windows x64 电脑的 D 盘，例如 `D:\Installers`。
 2. 打开解压后的 `eitan-hb-windows-x64` 文件夹，按下表双击入口。默认安装到 `D:\Programs\eitan-hb`。两个客户端都用时，安装一次就够了。
 3. 安装完成后，在客户端打开**实际安装目录**作为工作区，新建对话，附上图片和设计说明。
 
