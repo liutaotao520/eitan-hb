@@ -2,7 +2,7 @@
 
 把一组空间照片、效果图和设计说明，做成客户可以直接打开的动态网页。现场讲方案可以用可编辑的 PowerPoint，会后可以发 PDF，也可以把同一组镜头导出为带配乐的 MP4。WorkBuddy 和 Codex 共用同一个本地引擎。
 
-**新电脑首次安装**需要 Windows x64 离线整合包 `eitan-hb-setup-windows-x64-20261127.zip`（435 MB）。GitHub 发行页目前还没有这个附件。手头已有整合包的用户可按下方步骤安装。[查看发行页](https://github.com/liutaotao520/eitan-hb/releases)
+**新电脑首次安装**请下载这个 435 MB 的 Windows x64 完整包。里面包含本地引擎、运行环境、WorkBuddy 和 Codex 两个安装入口，以及中文安装说明。[下载完整离线安装包（ZIP）](https://github.com/liutaotao520/eitan-hb/releases/download/v2026.11.27/eitan-hb-setup-windows-x64-20261127.zip) · [查看发行说明](https://github.com/liutaotao520/eitan-hb/releases/tag/v2026.11.27)
 
 **已经装好 eitan-hb 引擎**的电脑可以直接下载对应的技能包：[WorkBuddy 技能 ZIP](https://raw.githubusercontent.com/liutaotao520/eitan-hb/main/skills/eitan-hb-skill-workbuddy.zip) · [Codex 技能 ZIP](https://raw.githubusercontent.com/liutaotao520/eitan-hb/main/skills/eitan-hb-skill-codex.zip)。两个小包各约 0.95 MB，均需配合本机引擎使用。
 
